@@ -8,7 +8,7 @@ DISCORD LINKS: MY COMMUNITY DISCORD here - https://discord.gg/ZANcbPb65W
 
 NEW 8.2-10.1 WMOS converted to Wotlk - https://model-changing.net/index.php?app=downloads&module=downloads&controller=view&id=368 - Credits goes to Implave. (USE GOOGLE CHROME)Patch-8(WMOS/M2/Tilesets) - https://drive.google.com/file/d/1kXWDRydvx-hgAmrJ6tnoSWQNXDcA-mKW/view - Cata-BFA Download IDM for Google Chrome to download large files. - https://www.internetdownloadmanager.com/
 
-Red Noggit Discord Server - https://discord.gg/BfAC93qW - noggit red style can be installed from this server!
+Red Noggit Discord Server - https://discord.gg/BfAC93qW - Noggit red style can be installed from this server!
 
 Original Noggit Style Discord Server - https://discord.gg/XXJcSxph - Original Noggit can be installed from this server!
 
